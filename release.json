@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/seerr",
   "version": "3.5.1",
-  "sha": "37214622f2011b5425238da5fa1b266c15612ee1",
-  "short_sha": "3721462",
-  "published_at": "2026-12-19T06:35:36Z",
+  "sha": "b6fcfabfff303871d8625332110d71388d5139dd",
+  "short_sha": "b6fcfab",
+  "published_at": "2026-12-19T09:02:22Z",
   "manifests": [
     {
       "tag": "3.1.0-debug",
-      "digest": "sha256:cc1ba65fc8447fe68d6a2b1dd61c4413e44627957ca2c2c94153098adfe876a6",
+      "digest": "sha256:cabfd5f73669c474104c7574c01ae37c526badec778c7c3410649743ccf3ce86",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "3.1.0-stable",
-      "digest": "sha256:1c82689487380d50951ea9e9b31ebb27ff8e322ce3b5d1ca6824c88fc3134637",
+      "digest": "sha256:b697a243e35bed8dd71f57b1885b6a43c7230be45813a70e273cffc550dedbb1",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
